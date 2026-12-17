@@ -1,16 +1,28 @@
 # Claude Code + API429 Starter Pack (`POST /v1/messages`)
 
+## Try it offline
+
+Check the Messages endpoint and confirm that a trailing /v1 is rejected.
+
+```sh
+python3 -B verify_claude_code_config.py
+```
+
+![Excerpt from the offline run](offline-preview.png)
+
+[Open the guide](https://api429.com/integrations/claude-code?utm_source=github&utm_medium=readme&utm_campaign=claude-code-api429-starter&utm_content=quickstart)
+
 **Claude Code в России через `ANTHROPIC_BASE_URL` — API429** / **Claude Code Custom Gateway (`ANTHROPIC_BASE_URL`) — API429**
 
 Step-by-step setup and offline-verifiable configuration kit for running **Claude Code CLI** through the **API429** Anthropic Messages gateway (`https://gateway.api429.com`).
 
 ## Canonical Links & Documentation
 
-- **RU Integration Guide:** [https://api429.com/integrations/claude-code](https://api429.com/integrations/claude-code)
-- **EN Integration Guide:** [https://api429.com/en/integrations/claude-code](https://api429.com/en/integrations/claude-code)
-- **Anthropic Provider Hub:** [https://api429.com/providers/anthropic](https://api429.com/providers/anthropic)
-- **Claude API Pricing Comparison:** [https://api429.com/compare/claude-api-pricing](https://api429.com/compare/claude-api-pricing)
-- **Model Catalog:** [https://api429.com/models](https://api429.com/models)
+- **RU Integration Guide:** [https://api429.com/integrations/claude-code](https://api429.com/integrations/claude-code?utm_source=github&utm_medium=readme&utm_campaign=claude-code-api429-starter&utm_content=guide)
+- **EN Integration Guide:** [https://api429.com/en/integrations/claude-code](https://api429.com/en/integrations/claude-code?utm_source=github&utm_medium=readme&utm_campaign=claude-code-api429-starter&utm_content=guide)
+- **Anthropic Provider Hub:** [https://api429.com/providers/anthropic](https://api429.com/providers/anthropic?utm_source=github&utm_medium=readme&utm_campaign=claude-code-api429-starter&utm_content=guide)
+- **Claude API Pricing Comparison:** [https://api429.com/compare/claude-api-pricing](https://api429.com/compare/claude-api-pricing?utm_source=github&utm_medium=readme&utm_campaign=claude-code-api429-starter&utm_content=guide)
+- **Model Catalog:** [https://api429.com/models](https://api429.com/models?utm_source=github&utm_medium=readme&utm_campaign=claude-code-api429-starter&utm_content=guide)
 
 ---
 
